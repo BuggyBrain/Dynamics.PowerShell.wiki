@@ -6,31 +6,44 @@ Please note that right now script has deployment region mentioned as APAC. You c
 
 To user powershell scripts there is a related csv file, modify it as appropriate.
 
-* AddUserToTeam
-Description
-To add users to specified team 
-Usage
-`>Import-Module -Name .\AssignRoleToUser.ps1`
-`>Add_User2Team -OrgName <Orgnaization Name>`
+* ## AddUserToTeam
+
+### Usage
+
+`Import-Module -Name .\AssignRoleToUser.ps1`
+
+`Add_User2Team -OrgName <Orgnaization Name>`
 
 
-* AssignRoleToUser
-Description
-To add users to specified team 
-Usage
-`>Import-Module -Name .\AssignRoleToUser.ps1`
-`>Assign-RoleToUser -OrgName <Orgnaization Name>`
 
-* ChangeUserBU
-Description
-To add users to specified team 
-Usage
-`>Import-Module -Name .\ChangeUserBU.ps1`
-`>Change-UserBU -OrgName <Orgnaization Name>`
 
-* CreateTeam
-Description
-To add users to specified team 
-Usage
-`>Import-Module -Name .\CreateTeam.ps1`
-`>Create-Team -OrgName <Orgnaization Name>`
+* ## AssignRoleToUser
+
+### Usage
+
+`Import-Module -Name .\AssignRoleToUser.ps1`
+
+`Assign-RoleToUser -OrgName <Orgnaization Name>`
+
+
+
+
+* ## ChangeUserBU
+
+### Usage
+
+`Import-Module -Name .\ChangeUserBU.ps1`
+
+`Change-UserBU -OrgName <Orgnaization Name>`
+
+
+
+
+* ## CreateTeam
+
+
+### Usage
+
+`Import-Module -Name .\CreateTeam.ps1`
+
+`Create-Team -OrgName <Orgnaization Name>`
